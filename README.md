@@ -30,7 +30,7 @@ This project is developed to demonstrate game development concepts, player movem
 | ↓ / S | Slide |
 | Space | Restart Game |
 
-## 🛠️ Technologies Used
+##  Technologies Used
 HTML , CSS , JS 
 
 
